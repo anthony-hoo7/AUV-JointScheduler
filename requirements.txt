@@ -1,0 +1,13 @@
+torch
+torchvision
+numpy
+scipy
+matplotlib
+pandas
+tqdm
+tensorboard
+pyyaml
+hydra-core
+gym==0.26
+pettingzoo==1.24
+supersuit
